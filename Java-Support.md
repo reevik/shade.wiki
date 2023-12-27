@@ -1,1 +1,1 @@
-The project is built with JDK 21. 
+The project is built with JDK 21 and leverages the new features of the new Java release, like virtual threads. As a result, your project must be built JDK 21 in order to be able to integrate the library.
